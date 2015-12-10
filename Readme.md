@@ -3,6 +3,8 @@
 ## History
 newest first
 
+* Add bootstrap e-commerce template
+
 * Add subcategories to Category
 
 * Generate Category model
