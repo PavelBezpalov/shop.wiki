@@ -4,6 +4,8 @@
 ## History
 newest first
 
+* Init heroku
+
 * Add bootstrap e-commerce template
 
 * Add subcategories to Category
