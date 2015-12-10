@@ -1,4 +1,5 @@
 # Shop
+[Live preview](https://blooming-fjord-2829.herokuapp.com/)
 
 ## History
 newest first
